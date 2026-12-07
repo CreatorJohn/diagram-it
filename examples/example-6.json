@@ -1,0 +1,1161 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-07T01:02:12.596Z",
+  "activeId": "ws-57b506",
+  "workspaces": [
+    {
+      "id": "ws-57b506",
+      "name": "Imported Graph",
+      "mode": "directed",
+      "nodes": [
+        {
+          "id": "57b506-n-S1",
+          "type": "graphNode",
+          "position": {
+            "x": 280,
+            "y": 80
+          },
+          "data": {
+            "name": "S1",
+            "role": "source",
+            "weight": "8"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-n-S2",
+          "type": "graphNode",
+          "position": {
+            "x": 280,
+            "y": 210
+          },
+          "data": {
+            "name": "S2",
+            "role": "source",
+            "weight": "7"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-n-M1",
+          "type": "graphNode",
+          "position": {
+            "x": 480,
+            "y": 80
+          },
+          "data": {
+            "name": "M1",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-n-M2",
+          "type": "graphNode",
+          "position": {
+            "x": 480,
+            "y": 210
+          },
+          "data": {
+            "name": "M2",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-n-C1",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 80
+          },
+          "data": {
+            "name": "C1",
+            "role": "sink",
+            "weight": "5"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-n-C2",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 210
+          },
+          "data": {
+            "name": "C2",
+            "role": "sink",
+            "weight": "6"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-n-C3",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 340
+          },
+          "data": {
+            "name": "C3",
+            "role": "sink",
+            "weight": "4"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-3ecf0d99",
+          "type": "graphNode",
+          "position": {
+            "x": 80,
+            "y": 480
+          },
+          "data": {
+            "name": "s",
+            "role": "source"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-93dcf9ee",
+          "type": "graphNode",
+          "position": {
+            "x": 280,
+            "y": 480
+          },
+          "data": {
+            "name": "S1",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-181889a5",
+          "type": "graphNode",
+          "position": {
+            "x": 280,
+            "y": 610
+          },
+          "data": {
+            "name": "S2",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-3af70d79",
+          "type": "graphNode",
+          "position": {
+            "x": 480,
+            "y": 480
+          },
+          "data": {
+            "name": "M1",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-5bd5e87b",
+          "type": "graphNode",
+          "position": {
+            "x": 480,
+            "y": 610
+          },
+          "data": {
+            "name": "M2",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-8523691d",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 480
+          },
+          "data": {
+            "name": "C1",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-c7b1169d",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 610
+          },
+          "data": {
+            "name": "C2",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-b6820f7a",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 740
+          },
+          "data": {
+            "name": "C3",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-15eeef01",
+          "type": "graphNode",
+          "position": {
+            "x": 880,
+            "y": 480
+          },
+          "data": {
+            "name": "t",
+            "role": "sink"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-60b06f58",
+          "type": "graphNode",
+          "position": {
+            "x": 80,
+            "y": 880
+          },
+          "data": {
+            "name": "s",
+            "role": "source"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-d4cfd75f",
+          "type": "graphNode",
+          "position": {
+            "x": 280,
+            "y": 880
+          },
+          "data": {
+            "name": "S1",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-d8cbc805",
+          "type": "graphNode",
+          "position": {
+            "x": 280,
+            "y": 1010
+          },
+          "data": {
+            "name": "S2",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-391b0bca",
+          "type": "graphNode",
+          "position": {
+            "x": 480,
+            "y": 880
+          },
+          "data": {
+            "name": "M1",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-e0f80c98",
+          "type": "graphNode",
+          "position": {
+            "x": 480,
+            "y": 1010
+          },
+          "data": {
+            "name": "M2",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-6fd1d1a0",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 880
+          },
+          "data": {
+            "name": "C1",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-2bf360c7",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 1010
+          },
+          "data": {
+            "name": "C2",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-e71ac62f",
+          "type": "graphNode",
+          "position": {
+            "x": 680,
+            "y": 1140
+          },
+          "data": {
+            "name": "C3",
+            "role": "normal"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        },
+        {
+          "id": "node-a61a3f12",
+          "type": "graphNode",
+          "position": {
+            "x": 880,
+            "y": 880
+          },
+          "data": {
+            "name": "t",
+            "role": "sink"
+          },
+          "measured": {
+            "width": 56,
+            "height": 56
+          },
+          "selected": false
+        }
+      ],
+      "edges": [
+        {
+          "id": "57b506-e-2",
+          "source": "57b506-n-S1",
+          "target": "57b506-n-M1",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-e-3",
+          "source": "57b506-n-S1",
+          "target": "57b506-n-M2",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-e-4",
+          "source": "57b506-n-S2",
+          "target": "57b506-n-M1",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 3,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-e-5",
+          "source": "57b506-n-S2",
+          "target": "57b506-n-M2",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 6,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-e-6",
+          "source": "57b506-n-M1",
+          "target": "57b506-n-C1",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-e-7",
+          "source": "57b506-n-M1",
+          "target": "57b506-n-C2",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-e-8",
+          "source": "57b506-n-M2",
+          "target": "57b506-n-C2",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "57b506-e-9",
+          "source": "57b506-n-M2",
+          "target": "57b506-n-C3",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-2dbbb097",
+          "source": "node-3ecf0d99",
+          "target": "node-93dcf9ee",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 8,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-3356b471",
+          "source": "node-3ecf0d99",
+          "target": "node-181889a5",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 7,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-8d879459",
+          "source": "node-93dcf9ee",
+          "target": "node-3af70d79",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-62ea7595",
+          "source": "node-93dcf9ee",
+          "target": "node-5bd5e87b",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 4,
+            "curveOffset": -80,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-379fb484",
+          "source": "node-181889a5",
+          "target": "node-3af70d79",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 3,
+            "curveOffset": -80,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-b4c4224d",
+          "source": "node-181889a5",
+          "target": "node-5bd5e87b",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 6,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-a6785869",
+          "source": "node-3af70d79",
+          "target": "node-8523691d",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-18e9452b",
+          "source": "node-3af70d79",
+          "target": "node-c7b1169d",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-d86c4eba",
+          "source": "node-5bd5e87b",
+          "target": "node-c7b1169d",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-3fbfbdfa",
+          "source": "node-5bd5e87b",
+          "target": "node-b6820f7a",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-5e632e6e",
+          "source": "node-8523691d",
+          "target": "node-15eeef01",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-f2f724e8",
+          "source": "node-c7b1169d",
+          "target": "node-15eeef01",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 6,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-19bca236",
+          "source": "node-b6820f7a",
+          "target": "node-15eeef01",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": -1,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-2fa4fd7f",
+          "source": "node-60b06f58",
+          "target": "node-d4cfd75f",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 8,
+            "upperBound": 8,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-da103e65",
+          "source": "node-60b06f58",
+          "target": "node-d8cbc805",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 7,
+            "upperBound": 7,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-9f09bbe4",
+          "source": "node-d4cfd75f",
+          "target": "node-391b0bca",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 5,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-9270a5af",
+          "source": "node-d4cfd75f",
+          "target": "node-e0f80c98",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 3,
+            "upperBound": 4,
+            "curveOffset": -80,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-ad8288ab",
+          "source": "node-d8cbc805",
+          "target": "node-391b0bca",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 2,
+            "upperBound": 3,
+            "curveOffset": -80,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-136231b8",
+          "source": "node-d8cbc805",
+          "target": "node-e0f80c98",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 5,
+            "upperBound": 6,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-9e31aa50",
+          "source": "node-391b0bca",
+          "target": "node-6fd1d1a0",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 5,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-a12f7df5",
+          "source": "node-391b0bca",
+          "target": "node-2bf360c7",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 2,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-8e71a923",
+          "source": "node-e0f80c98",
+          "target": "node-2bf360c7",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 4,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-e9d3d506",
+          "source": "node-e0f80c98",
+          "target": "node-e71ac62f",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 4,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-2318a1f6",
+          "source": "node-6fd1d1a0",
+          "target": "node-a61a3f12",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 5,
+            "upperBound": 5,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-4337e54a",
+          "source": "node-2bf360c7",
+          "target": "node-a61a3f12",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 6,
+            "upperBound": 6,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        },
+        {
+          "id": "edge-2f1a9768",
+          "source": "node-e71ac62f",
+          "target": "node-a61a3f12",
+          "sourceHandle": "right",
+          "targetHandle": "left",
+          "type": "labeledEdge",
+          "markerEnd": {
+            "type": "arrowclosed",
+            "width": 18,
+            "height": 18
+          },
+          "data": {
+            "lowerBound": 0,
+            "currentCapacity": 4,
+            "upperBound": 4,
+            "curveOffset": 0,
+            "highlighted": false
+          },
+          "selected": false
+        }
+      ],
+      "highlightMode": true
+    }
+  ]
+}

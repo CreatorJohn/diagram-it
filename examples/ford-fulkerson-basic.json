@@ -1,0 +1,23 @@
+{
+  "name": "Ford-Fulkerson (Basic Flow)",
+  "mode": "directed",
+  "nodes": [
+    { "id": "s", "type": "graphNode", "position": { "x": 60, "y": 180 }, "data": { "name": "s", "role": "source" } },
+    { "id": "a", "type": "graphNode", "position": { "x": 260, "y": 70 }, "data": { "name": "A", "role": "normal" } },
+    { "id": "b", "type": "graphNode", "position": { "x": 260, "y": 290 }, "data": { "name": "B", "role": "normal" } },
+    { "id": "c", "type": "graphNode", "position": { "x": 480, "y": 70 }, "data": { "name": "C", "role": "normal" } },
+    { "id": "d", "type": "graphNode", "position": { "x": 480, "y": 290 }, "data": { "name": "D", "role": "normal" } },
+    { "id": "t", "type": "graphNode", "position": { "x": 680, "y": 180 }, "data": { "name": "t", "role": "sink" } }
+  ],
+  "edges": [
+    { "id": "e-s-a", "source": "s", "target": "a", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 10 } },
+    { "id": "e-s-b", "source": "s", "target": "b", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 10 } },
+    { "id": "e-a-b", "source": "a", "target": "b", "sourceHandle": "bottom", "targetHandle": "top", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 2 } },
+    { "id": "e-a-c", "source": "a", "target": "c", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 4 } },
+    { "id": "e-a-d", "source": "a", "target": "d", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 8 } },
+    { "id": "e-b-d", "source": "b", "target": "d", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 9 } },
+    { "id": "e-d-c", "source": "d", "target": "c", "sourceHandle": "top", "targetHandle": "bottom", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 6 } },
+    { "id": "e-c-t", "source": "c", "target": "t", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 10 } },
+    { "id": "e-d-t", "source": "d", "target": "t", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 10 } }
+  ]
+}

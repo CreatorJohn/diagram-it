@@ -1,0 +1,17 @@
+{
+  "name": "Min-Cost Flow (With Bounds & Price)",
+  "mode": "directed",
+  "nodes": [
+    { "id": "s", "type": "graphNode", "position": { "x": 80, "y": 170 }, "data": { "name": "s", "weight": "+5", "role": "source" } },
+    { "id": "u", "type": "graphNode", "position": { "x": 300, "y": 70 }, "data": { "name": "U", "weight": "0", "role": "normal" } },
+    { "id": "v", "type": "graphNode", "position": { "x": 300, "y": 270 }, "data": { "name": "V", "weight": "0", "role": "normal" } },
+    { "id": "t", "type": "graphNode", "position": { "x": 540, "y": 170 }, "data": { "name": "t", "weight": "-5", "role": "sink" } }
+  ],
+  "edges": [
+    { "id": "e-s-u", "source": "s", "target": "u", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 1, "currentCapacity": 0, "upperBound": 4, "price": 2 } },
+    { "id": "e-s-v", "source": "s", "target": "v", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 5, "price": 5 } },
+    { "id": "e-u-v", "source": "u", "target": "v", "sourceHandle": "bottom", "targetHandle": "top", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 3, "price": 1 } },
+    { "id": "e-u-t", "source": "u", "target": "t", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 0, "currentCapacity": 0, "upperBound": 4, "price": 6 } },
+    { "id": "e-v-t", "source": "v", "target": "t", "sourceHandle": "right", "targetHandle": "left", "type": "labeledEdge", "data": { "lowerBound": 1, "currentCapacity": 0, "upperBound": 5, "price": 2 } }
+  ]
+}
