@@ -702,7 +702,6 @@ export function App() {
 
       <ImportGraphDialog
         open={importDialogOpen}
-        defaultMode={activeWorkspace.mode}
         onClose={() => setImportDialogOpen(false)}
         onImport={handleImportWorkspace}
         onImportBoard={handleImportBoard}

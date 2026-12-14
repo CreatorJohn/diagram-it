@@ -12,21 +12,20 @@ import {
 
 interface ImportGraphDialogProps {
   open: boolean;
-  defaultMode: GraphMode;
   onClose: () => void;
   onImport: (workspace: GraphWorkspace) => void;
   onImportBoard: (workspaces: GraphWorkspace[], activeId?: string) => void;
 }
 
-const SAMPLE_INPUT = `s A 10
-s B 10
-A B 2
-A C 4
-A D 8
-B D 9
-D C 6
-C t 10
-D t 10`;
+const SAMPLE_INPUT = `s -> A 10
+s -> B 10
+A -> B 2
+A -> C 4
+A -> D 8
+B -> D 9
+D -> C 6
+C -> t 10
+D -> t 10`;
 
 function inferRole(name: string): NodeRole {
   const lower = name.toLowerCase();
@@ -152,7 +151,6 @@ function layoutNodes(nodeNames: string[], edges: { source: string; target: strin
 
 function parseGraphInput(
   raw: string,
-  mode: GraphMode,
 ): { workspace?: GraphWorkspace; error?: string } {
   const lines = raw
     .split(/\r?\n/)
@@ -165,7 +163,12 @@ function parseGraphInput(
 
   const nodeNames: string[] = [];
   const nodeSet = new Set<string>();
-  const rawEdges: { source: string; target: string; data: AppEdge['data'] }[] = [];
+  const parsedEntries: {
+    source: string;
+    target: string;
+    directed: boolean;
+    rest: string[];
+  }[] = [];
 
   const ensureNode = (name: string) => {
     if (!nodeSet.has(name)) {
@@ -175,25 +178,58 @@ function parseGraphInput(
   };
 
   for (let i = 0; i < lines.length; i++) {
-    const cleaned = lines[i].replace(/\s*(->|--)\s*/g, ' ');
-    const parts = cleaned.split(/\s+/);
+    const line = lines[i];
+    const isDirected = line.includes('->');
 
+    if (isDirected) {
+      const tokens = line.replace(/\s*->\s*/g, ' -> ').split(/\s+/);
+      const arrowIdx = tokens.indexOf('->');
+      const source = arrowIdx === 1 ? tokens[0] : '';
+      const target = tokens[arrowIdx + 1] ?? '';
+      if (!source || !target || target === '->') {
+        return {
+          error: `Line ${i + 1} has invalid directed edge syntax: "${line}"`,
+        };
+      }
+      // Support optional "->" after "to" as well (e.g. "u -> v -> 10")
+      const restStart =
+        tokens[arrowIdx + 2] === '->' ? arrowIdx + 3 : arrowIdx + 2;
+      const rest = tokens.slice(restStart);
+      ensureNode(source);
+      ensureNode(target);
+      parsedEntries.push({ source, target, directed: true, rest });
+      continue;
+    }
+
+    const parts = line.replace(/\s*--\s*/g, ' ').split(/\s+/);
     if (parts.length === 1) {
       ensureNode(parts[0]);
       continue;
     }
 
     const [source, target, ...rest] = parts;
-    const edgeData = parseEdgeNumbers(rest, mode);
-    if (edgeData === null) {
-      return {
-        error: `Line ${i + 1} has invalid numeric edge values: "${lines[i]}"`,
-      };
-    }
-
     ensureNode(source);
     ensureNode(target);
-    rawEdges.push({ source, target, data: edgeData });
+    parsedEntries.push({ source, target, directed: false, rest });
+  }
+
+  const mode: GraphMode = parsedEntries.some((e) => e.directed)
+    ? 'directed'
+    : 'undirected';
+
+  const rawEdges: { source: string; target: string; data: AppEdge['data'] }[] = [];
+  for (let i = 0; i < parsedEntries.length; i++) {
+    const entry = parsedEntries[i];
+    const edgeData = parseEdgeNumbers(entry.rest, mode);
+    if (edgeData === null) {
+      return {
+        error: `Edge ${entry.source} ${entry.directed ? '->' : '--'} ${entry.target} has invalid numeric values.`,
+      };
+    }
+    rawEdges.push({ source: entry.source, target: entry.target, data: edgeData });
+    if (!entry.directed && mode === 'directed') {
+      rawEdges.push({ source: entry.target, target: entry.source, data: edgeData });
+    }
   }
 
   const positions = layoutNodes(nodeNames, rawEdges);
@@ -273,14 +309,12 @@ function tryParseBoardJson(raw: string): { workspaces: GraphWorkspace[]; activeI
 
 export function ImportGraphDialog({
   open,
-  defaultMode,
   onClose,
   onImport,
   onImportBoard,
 }: ImportGraphDialogProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [text, setText] = useState(SAMPLE_INPUT);
-  const [mode, setMode] = useState<GraphMode>(defaultMode);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -288,13 +322,12 @@ export function ImportGraphDialog({
     if (!dialog) return;
 
     if (open && !dialog.open) {
-      setMode(defaultMode);
       setError(null);
       dialog.showModal();
     } else if (!open && dialog.open) {
       dialog.close();
     }
-  }, [open, defaultMode]);
+  }, [open]);
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -304,7 +337,7 @@ export function ImportGraphDialog({
       onClose();
       return;
     }
-    const result = parseGraphInput(text, mode);
+    const result = parseGraphInput(text);
     if (result.error || !result.workspace) {
       setError(result.error ?? 'Could not parse input.');
       return;
@@ -347,44 +380,6 @@ export function ImportGraphDialog({
           </button>
         </div>
 
-        <fieldset className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 p-0.5 text-xs">
-          <legend className="sr-only">Imported graph directionality</legend>
-          <label
-            className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-all cursor-pointer ${
-              mode === 'directed'
-                ? 'bg-white dark:bg-slate-900 text-blue-700 dark:text-blue-300 shadow-xs'
-                : 'text-slate-600 dark:text-slate-400'
-            }`}
-          >
-            <input
-              type="radio"
-              name="importMode"
-              value="directed"
-              checked={mode === 'directed'}
-              onChange={() => setMode('directed')}
-              className="sr-only"
-            />
-            → Directed
-          </label>
-          <label
-            className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 font-medium transition-all cursor-pointer ${
-              mode === 'undirected'
-                ? 'bg-white dark:bg-slate-900 text-blue-700 dark:text-blue-300 shadow-xs'
-                : 'text-slate-600 dark:text-slate-400'
-            }`}
-          >
-            <input
-              type="radio"
-              name="importMode"
-              value="undirected"
-              checked={mode === 'undirected'}
-              onChange={() => setMode('undirected')}
-              className="sr-only"
-            />
-            — Undirected
-          </label>
-        </fieldset>
-
         <div className="space-y-1.5">
           <div className="flex items-center justify-between gap-2">
             <label htmlFor="import-graph-text" className="block text-xs font-medium text-slate-700 dark:text-slate-300">
@@ -413,9 +408,11 @@ export function ImportGraphDialog({
             className="w-full rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 p-2.5 text-xs font-mono text-slate-900 dark:text-slate-100"
           />
           <p id="import-format-help" className="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
-            Formats: <code>u v cap</code>, <code>u v flow/cap</code>, <code>u v flow cap</code>,{' '}
-            <code>u v low flow up</code>, or <code>u v low flow up price</code> (arrows like{' '}
-            <code>u -&gt; v</code> also supported).
+            Directed edges use <code>-&gt;</code> (<code>u -&gt; v cap</code>). Edges without{' '}
+            <code>-&gt;</code> (<code>u v cap</code>) are undirected, or become bidirectional directed
+            edges if at least one <code>-&gt;</code> edge is present. Values: <code>cap</code>,{' '}
+            <code>flow/cap</code>, <code>flow cap</code>, <code>low flow up</code>, or{' '}
+            <code>low flow up price</code>.
           </p>
         </div>
 
